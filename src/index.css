@@ -1,0 +1,170 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-pink-sky: #F7B6D2;
+    --color-pink-mid: #EE8FBE;
+    --color-pink-vibrant: #E94C91;
+    --color-magenta-deep: #D4146E;
+    --color-plum-dark: #8E174D;
+    --color-soft-white: #FFF8FC;
+    --color-gold: #FFD700;
+    --color-gold-dark: #C69214;
+    --color-mint: #2ECC71;
+    --color-mint-dark: #1E824C;
+  }
+
+  html, body {
+    background-color: #8E174D;
+    color: #8E174D;
+    font-family: 'Pixelify Sans', 'Press Start 2P', sans-serif;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Custom Pixel Fonts */
+.font-press-start {
+  font-family: 'Press Start 2P', monospace;
+}
+
+.font-pixelify {
+  font-family: 'Pixelify Sans', cursive, sans-serif;
+}
+
+.font-vt323 {
+  font-family: 'VT323', monospace;
+}
+
+/* Pixel Hard Offset Shadows */
+.pixel-shadow-sm {
+  box-shadow: 3px 3px 0px #8E174D;
+}
+
+.pixel-shadow-md {
+  box-shadow: 5px 5px 0px #8E174D;
+}
+
+.pixel-shadow-lg {
+  box-shadow: 8px 8px 0px #8E174D;
+}
+
+.pixel-shadow-white {
+  box-shadow: 5px 5px 0px #FFF8FC;
+}
+
+.pixel-shadow-gold {
+  box-shadow: 5px 5px 0px #8E174D;
+}
+
+.pixel-shadow-inset {
+  box-shadow: inset 3px 3px 0px rgba(255, 255, 255, 0.4), inset -3px -3px 0px rgba(142, 23, 77, 0.3), 5px 5px 0px #8E174D;
+}
+
+/* Active Press Effect for Pixel Buttons */
+.pixel-btn-active:active {
+  transform: translate(3px, 3px);
+  box-shadow: 2px 2px 0px #8E174D !important;
+}
+
+/* Hard 8-Bit Pixel Borders */
+.pixel-border-sm {
+  border: 2px solid #8E174D;
+}
+
+.pixel-border-md {
+  border: 4px solid #8E174D;
+}
+
+.pixel-border-lg {
+  border: 6px solid #8E174D;
+}
+
+.pixel-border-white {
+  border: 4px solid #FFF8FC;
+}
+
+/* Stepped Pixel Frame Effect */
+.pixel-frame {
+  position: relative;
+  background-color: #FFF8FC;
+  border: 4px solid #8E174D;
+  box-shadow: 6px 6px 0px #8E174D;
+}
+
+/* Dithering Grid Background Pattern */
+.pixel-dither-bg {
+  background-image: radial-gradient(#E94C91 1.5px, transparent 1.5px);
+  background-size: 12px 12px;
+}
+
+/* Keyframe Animations */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes coinBob {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(3deg);
+  }
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 2px rgba(233, 76, 145, 0.4));
+  }
+  50% {
+    filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.8));
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+.animate-coin-bob {
+  animation: coinBob 2.5s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkle 2s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+/* Reduced Motion Preference Support */
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-coin-bob,
+  .animate-twinkle,
+  .animate-pulse-glow {
+    animation: none !important;
+  }
+}
